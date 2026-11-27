@@ -1,8 +1,12 @@
 export class Employee {
+    // non static members of the class
     private name : string;
     private salary : number;
     public id : number;
     protected deportment: string;
+
+    // static members of the class
+    static companyName: string= "Quest logic";
     constructor(name:string, salary: number, id: number, deportment: string) {
         this.name = name;
         this.salary = salary;
